@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef0f4"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9ecf1"/><stop offset="1" stop-color="#c3c9d3"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4fb6fb"/><stop offset="1" stop-color="#c2e9ff"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1f3f6"/><stop offset="1" stop-color="#a7aeb9"/>
+    </linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f2f8"/><stop offset="1" stop-color="#b8c9d6"/></linearGradient>
+<linearGradient id="lidm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a2c"/><stop offset="1" stop-color="#c4461c"/></linearGradient>
+  </defs>
+<path filter="url(#drop)" fill="url(#paper)" d="M58 12 H162 L216 66 V226 Q216 244 198 244 H58 Q40 244 40 226 V30 Q40 12 58 12 Z"/><path fill="none" stroke="#000" stroke-opacity="0.13" stroke-width="2" d="M58 12 H162 L216 66 V226 Q216 244 198 244 H58 Q40 244 40 226 V30 Q40 12 58 12 Z"/><path fill="url(#fold)" d="M162 12 V50 Q162 66 178 66 H216 Z"/><path fill="none" stroke="#000" stroke-opacity="0.12" stroke-width="2" stroke-linejoin="round" d="M162 12 V50 Q162 66 178 66 H216 Z"/>
+<g filter="url(#lift)"><path d="M82 104 Q70 112 70 128 V194 Q70 212 88 212 H168 Q186 212 186 194 V128 Q186 112 174 104 Z" fill="url(#glass)"/></g><path d="M82 104 Q70 112 70 128 V194 Q70 212 88 212 H168 Q186 212 186 194 V128 Q186 112 174 104 Z" fill="none" stroke="#7f95a8" stroke-width="3"/><rect x="78" y="76" width="100" height="32" rx="8" fill="url(#lidm)"/><path d="M92 80 V104 M106 80 V104 M120 80 V104 M134 80 V104 M148 80 V104 M162 80 V104" stroke="#000" stroke-opacity="0.15" stroke-width="4"/><rect x="70" y="138" width="116" height="48" fill="url(#lidm)"/><g transform="translate(128 148.0) scale(2.8000)" fill="none" stroke="#fff" stroke-width="2.679" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(-12.90 0)" d="M5.6 0 V6.6 C5.6 8.8 4.4 10 2.7 10 C1.3 10 0.4 9.2 0 8"/><path transform="translate(-4.70 0)" d="M0 10 L4 0 L8 10 M1.5 6.6 H6.5"/><path transform="translate(5.90 0)" d="M0 10 V0 H3.6 C5.6 0 6.8 1.2 6.8 3 C6.8 4.8 5.6 6 3.6 6 H0 M3.8 6 L7 10"/></g><path d="M84 124 V130 M84 194 V200" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-opacity="0.8"/>
+</svg>

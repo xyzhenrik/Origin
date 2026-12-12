@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef0f4"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9ecf1"/><stop offset="1" stop-color="#c3c9d3"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4fb6fb"/><stop offset="1" stop-color="#c2e9ff"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1f3f6"/><stop offset="1" stop-color="#a7aeb9"/>
+    </linearGradient>
+<linearGradient id="code" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b6cff"/><stop offset="1" stop-color="#3d7fe0"/></linearGradient>
+  </defs>
+<path filter="url(#drop)" fill="url(#paper)" d="M58 12 H162 L216 66 V226 Q216 244 198 244 H58 Q40 244 40 226 V30 Q40 12 58 12 Z"/><path fill="none" stroke="#000" stroke-opacity="0.13" stroke-width="2" d="M58 12 H162 L216 66 V226 Q216 244 198 244 H58 Q40 244 40 226 V30 Q40 12 58 12 Z"/><path fill="url(#fold)" d="M162 12 V50 Q162 66 178 66 H216 Z"/><path fill="none" stroke="#000" stroke-opacity="0.12" stroke-width="2" stroke-linejoin="round" d="M162 12 V50 Q162 66 178 66 H216 Z"/>
+<svg x="37.0" y="57.0" width="182" height="182" viewBox="0 0 16 16" fill="none"><path d="M7.5 5C7.102 5 6.72 5.158 6.439 5.439C6.158 5.72 6 6.102 6 6.5V9.5C6 9.897 6.158 10.279 6.439 10.56C6.72 10.842 7.102 11 7.5 11C7.897 11 8.279 10.842 8.56 10.56C8.841 10.279 9 9.897 9 9.5C9 9.223 9.223 9 9.5 9C9.776 9 10 9.223 10 9.5C10 10.163 9.736 10.798 9.267 11.267C8.798 11.736 8.163 12 7.5 12C6.836 12 6.201 11.736 5.732 11.267C5.263 10.798 5 10.163 5 9.5V6.5C5 5.836 5.263 5.201 5.732 4.732C6.201 4.263 6.836 4 7.5 4C8.163 4 8.798 4.263 9.267 4.732C9.736 5.201 10 5.836 10 6.5C10 6.776 9.776 7 9.5 7C9.223 7 9 6.776 9 6.5C9 6.102 8.841 5.72 8.56 5.439C8.279 5.158 7.897 5 7.5 5Z" fill="#388a34" /></svg>
+</svg>

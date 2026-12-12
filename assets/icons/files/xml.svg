@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef0f4"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9ecf1"/><stop offset="1" stop-color="#c3c9d3"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4fb6fb"/><stop offset="1" stop-color="#c2e9ff"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1f3f6"/><stop offset="1" stop-color="#a7aeb9"/>
+    </linearGradient>
+<linearGradient id="xml" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a7fd0"/><stop offset="1" stop-color="#0a52a0"/></linearGradient>
+  </defs>
+<path filter="url(#drop)" fill="url(#paper)" d="M58 12 H162 L216 66 V226 Q216 244 198 244 H58 Q40 244 40 226 V30 Q40 12 58 12 Z"/><path fill="none" stroke="#000" stroke-opacity="0.13" stroke-width="2" d="M58 12 H162 L216 66 V226 Q216 244 198 244 H58 Q40 244 40 226 V30 Q40 12 58 12 Z"/><path fill="url(#fold)" d="M162 12 V50 Q162 66 178 66 H216 Z"/><path fill="none" stroke="#000" stroke-opacity="0.12" stroke-width="2" stroke-linejoin="round" d="M162 12 V50 Q162 66 178 66 H216 Z"/>
+<rect x="66" y="44" width="96" height="12" rx="6.0" fill="#c6cedb"/><rect x="66" y="68" width="70" height="12" rx="6.0" fill="#c6cedb"/><rect x="46" y="98" width="164" height="116" rx="18" fill="url(#xml)"/><rect x="46" y="98" width="164" height="58.0" rx="18" fill="#fff" fill-opacity="0.08"/><g transform="translate(128.0 137.0) scale(3.8000)" fill="none" stroke="#fff" stroke-width="3.421" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(-16.56 0)" d="M0 0 L7.6 10 M7.6 0 L0 10"/><path transform="translate(-3.70 0)" d="M0 10 V0 L4.5 6.4 L9 0 V10"/><path transform="translate(10.56 0)" d="M0 0 V10 H6"/></g>
+</svg>

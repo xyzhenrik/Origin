@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef0f4"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9ecf1"/><stop offset="1" stop-color="#c3c9d3"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4fb6fb"/><stop offset="1" stop-color="#c2e9ff"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1f3f6"/><stop offset="1" stop-color="#a7aeb9"/>
+    </linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b7cce3"/><stop offset="0.35" stop-color="#eef4fb"/><stop offset="0.7" stop-color="#dbe7f4"/><stop offset="1" stop-color="#a9c0da"/></linearGradient>
+<linearGradient id="glassfront" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cfe0f2" stop-opacity="0.6"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.3"/><stop offset="0.7" stop-color="#e3edf8" stop-opacity="0.25"/><stop offset="1" stop-color="#b6cbe2" stop-opacity="0.6"/></linearGradient>
+<linearGradient id="hole" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f4d61"/><stop offset="1" stop-color="#7a8ca5"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f9fc"/><stop offset="1" stop-color="#b9cbe0"/></linearGradient>
+<linearGradient id="crumple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4dfd3"/></linearGradient>
+<clipPath id="binclip"><path d="M46 72 L66 222 Q68 240 86 240 H170 Q188 240 190 222 L210 72 Z"/></clipPath>
+  </defs>
+<path filter="url(#drop)" d="M46 72 L66 222 Q68 240 86 240 H170 Q188 240 190 222 L210 72 Z" fill="url(#glass)"/>
+<path d="M46 72 L66 222 Q68 240 86 240 H170 Q188 240 190 222 L210 72 Z" fill="none" stroke="#6f8fb3" stroke-width="4" stroke-linejoin="round"/>
+<ellipse cx="128" cy="68" rx="88" ry="22" fill="url(#rim)" stroke="#6f8fb3" stroke-width="4"/>
+<ellipse cx="128" cy="66" rx="72" ry="13" fill="url(#hole)"/>
+<path d="M137.9 127.4 A36 36 0 0 1 164.0 160.7" fill="none" stroke="#2f7fd8" stroke-width="13" stroke-linecap="round"/><path d="M180.2 160.2 L160.9 176.6 L147.7 161.3 Z" fill="#2f7fd8" stroke="#2f7fd8" stroke-width="4" stroke-linejoin="round"/><path d="M153.0 187.9 A36 36 0 0 1 111.1 193.8" fill="none" stroke="#2f7fd8" stroke-width="13" stroke-linecap="round"/><path d="M103.5 208.1 L98.9 183.2 L118.7 179.4 Z" fill="#2f7fd8" stroke="#2f7fd8" stroke-width="4" stroke-linejoin="round"/><path d="M93.1 170.7 A36 36 0 0 1 108.9 131.5" fill="none" stroke="#2f7fd8" stroke-width="13" stroke-linecap="round"/><path d="M100.3 117.7 L124.2 126.2 L117.5 145.3 Z" fill="#2f7fd8" stroke="#2f7fd8" stroke-width="4" stroke-linejoin="round"/>
+</svg>

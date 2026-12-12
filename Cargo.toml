@@ -1,0 +1,20 @@
+[package]
+name = "origin"
+version = "1.0.0"
+edition = "2021"
+description = "A fast native Linux file manager"
+
+[dependencies]
+egui = "0.37"
+eframe = "0.37"
+zip = "0.6"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp", "bmp"] }
+wayland-client = "0.31"
+raw-window-handle = "0.6"
+wayland-backend = { version = "0.3", features = ["client_system"] }
+dbus = "0.9"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

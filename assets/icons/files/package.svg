@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef0f4"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9ecf1"/><stop offset="1" stop-color="#c3c9d3"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4fb6fb"/><stop offset="1" stop-color="#c2e9ff"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1f3f6"/><stop offset="1" stop-color="#a7aeb9"/>
+    </linearGradient>
+<linearGradient id="boxtop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c48c"/><stop offset="1" stop-color="#d4a463"/></linearGradient>
+<linearGradient id="boxl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d29a58"/><stop offset="1" stop-color="#b27a3e"/></linearGradient>
+<linearGradient id="boxr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98142"/><stop offset="1" stop-color="#946231"/></linearGradient>
+  </defs>
+<path filter="url(#drop)" fill="url(#paper)" d="M58 12 H162 L216 66 V226 Q216 244 198 244 H58 Q40 244 40 226 V30 Q40 12 58 12 Z"/><path fill="none" stroke="#000" stroke-opacity="0.13" stroke-width="2" d="M58 12 H162 L216 66 V226 Q216 244 198 244 H58 Q40 244 40 226 V30 Q40 12 58 12 Z"/><path fill="url(#fold)" d="M162 12 V50 Q162 66 178 66 H216 Z"/><path fill="none" stroke="#000" stroke-opacity="0.12" stroke-width="2" stroke-linejoin="round" d="M162 12 V50 Q162 66 178 66 H216 Z"/>
+<g filter="url(#lift)"><path d="M128 74 L198 109.0 L128 144.0 L58 109.0 Z" fill="url(#boxtop)"/><path d="M58 109.0 L128 144.0 V214.0 L58 179.0 Z" fill="url(#boxl)"/><path d="M198 109.0 L128 144.0 V214.0 L198 179.0 Z" fill="url(#boxr)"/></g><path d="M93 91.5 L163 126.5 V196.5" fill="none" stroke="#f3dcb5" stroke-width="16" stroke-opacity="0.9" stroke-linejoin="round"/><path d="M58 109 L128 144 L198 109 M128 144 V214" fill="none" stroke="#7a4c1e" stroke-opacity="0.35" stroke-width="3"/>
+</svg>
